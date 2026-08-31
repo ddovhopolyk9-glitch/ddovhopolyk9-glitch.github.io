@@ -1,0 +1,76 @@
+backend:
+  name: git-gateway
+  branch: main # або master, залежно від назви головної гілки
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  # 1. Головна карусель (Максимум 5 баннерів)
+  - name: "hero_banners"
+    label: "Hero Banners (Max 5)"
+    files:
+      - file: "content/hero.json"
+        label: "Головні Баннери"
+        name: "hero"
+        fields:
+          - label: "Баннери"
+            name: "items"
+            widget: "list"
+            max: 5
+            min: 1
+            fields:
+              - { label: "Заголовок", name: "title", widget: "string" }
+              - { label: "Підзаголовок", name: "subtitle", widget: "string", required: false }
+              - { label: "Відео / Фото (URL)", name: "media_url", widget: "file" }
+              - { label: "Посилання на матеріал", name: "link", widget: "string" }
+
+  # 2. Бігучий рядок
+  - name: "ticker"
+    label: "Ticker Line"
+    files:
+      - file: "content/ticker.json"
+        label: "Бігучий рядок"
+        name: "ticker_data"
+        fields:
+          - { label: "Текст анонсу / Хештеги", name: "text", widget: "string" }
+
+  # 3. STORE (Товари та Промокоди)
+  - name: "store"
+    label: "Store & Promo"
+    folder: "content/store"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Назва товару/партнера", name: "title", widget: "string" }
+      - { label: "Бренд", name: "brand", widget: "string" }
+      - { label: "Обкладинка", name: "image", widget: "image" }
+      - { label: "Промокод", name: "promocode", widget: "string", required: false }
+      - { label: "Посилання", name: "link", widget: "string" }
+      - { label: "Показувати на головній", name: "featured", widget: "boolean", default: true }
+
+  # 4. TEAM (Команда)
+  - name: "team"
+    label: "Team Members"
+    folder: "content/team"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Ім'я", name: "name", widget: "string" }
+      - { label: "Роль / Посада", name: "role", widget: "string" }
+      - { label: "Фото", name: "photo", widget: "image" }
+      - { label: "Instagram / Соцмережа", name: "social_link", widget: "string", required: false }
+
+  # 5. ARCHIVE (Захищений архів)
+  - name: "archive"
+    label: "Archive (Vault)"
+    folder: "content/archive"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Назва матеріалу", name: "title", widget: "string" }
+      - { label: "Рік / Дата", name: "year", widget: "string" }
+      - { label: "Формат", name: "type", widget: "select", options: ["Photo", "Video", "3D Render", "Article"] }
+      - { label: "Рівень доступу", name: "access_tier", widget: "select", options: ["Public Preview", "Tier 1 (Subscribers)", "Exclusive Access"] }
+      - { label: "Прев'ю (Blur / Thumbnail)", name: "preview_image", widget: "image" }
+      - { label: "Захищене посилання на медіа", name: "protected_url", widget: "string" }
