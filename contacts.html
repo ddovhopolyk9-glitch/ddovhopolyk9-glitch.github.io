@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WALK — Контакти та Редакція</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contacts">
+  <div id="site-menu"></div>
+  <div class="page-shell">
+    <header id="site-header" class="site-header"></header>
+    <hr class="section-divider">
+    <div id="contacts-page-title" class="section-bar"></div>
+
+    <main class="content-pad">
+      <section id="office" class="contact-block">
+        <h2 id="office-title" class="contact-subtitle"></h2>
+        <div class="contact-row"><span class="contact-icon-circle">☎</span><span id="office-phone"></span></div>
+        <div class="contact-row"><span class="contact-icon-circle">✉</span><span id="office-email"></span></div>
+      </section>
+
+      <section id="proposals" class="contact-block">
+        <div id="proposal-title" class="proposal-label"></div>
+        <textarea id="proposal-input" class="proposal-textarea"></textarea>
+        <div class="proposal-actions">
+          <button id="proposal-send-btn" class="send-proposal-btn"></button>
+          <button id="help-modal-btn" class="help-btn"></button>
+        </div>
+      </section>
+
+      <section id="ads" class="contact-block">
+        <h2 id="ads-title" class="contacts-gray-heading"></h2>
+        <p id="ads-desc" class="ads-desc-centered"></p>
+      </section>
+
+      <section id="team" class="contact-block">
+        <h2 id="team-title" class="contacts-gray-heading"></h2>
+        <div id="team-slots-stack" class="team-slots-stack"></div>
+        <div id="team-footer-note" class="team-footer-note"></div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+  </div>
+
+  <!-- Модальне вікно «Довідка» -->
+  <div id="help-modal" class="modal-overlay">
+    <div class="modal-card">
+      <img src="assets/stamp-logo.svg" alt="Stamp" class="modal-stamp">
+      <button id="help-modal-close" class="modal-close-btn" aria-label="Close">×</button>
+      <p id="help-modal-text" class="modal-text"></p>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
