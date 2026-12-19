@@ -81,8 +81,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         </aside>
       `;
     }
-
-    const footer = document.getElementById('site-footer');
+  const footer = document.getElementById('site-footer');
     if (footer) {
       const socialsHtml = CFG.links.socials.map(s => {
         const key = (s.id  s.key  s.name || '').toLowerCase().trim();
