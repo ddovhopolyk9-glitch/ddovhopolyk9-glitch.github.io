@@ -84,10 +84,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   const footer = document.getElementById('site-footer');
     if (footer) {
       const socialsHtml = CFG.links.socials.map(s => {
-        const key = (s.id || s.key || s.name || '').toLowerCase().trim();
-        const icon = SOCIAL_ICONS[key];
-        return <a href="${s.url}" target="_blank" rel="noopener" aria-label="${s.name || key}">${icon || s.name}</a>;
-      }).join('');
+  const key = (s.id || s.key || s.name || '').toLowerCase().trim();
+  const icon = SOCIAL_ICONS[key];
+  return <a href="${s.url}" target="_blank" rel="noopener" aria-label="${s.name || key}">${icon || s.name}</a>;
+}).join('');
       footer.innerHTML = `
         <div class="footer-copy">${t.footerCopy}</div>
         <div class="footer-socials">${socialsHtml}</div>
