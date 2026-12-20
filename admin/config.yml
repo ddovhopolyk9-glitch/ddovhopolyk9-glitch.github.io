@@ -1,6 +1,9 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: ddovhpolyk9-glitch/ddovhopolyk9-glitch.github.io
   branch: main
+  base_url: https://walknoir-oauth.ddovhopolyk9.workers.dev
+  auth_endpoint: auth
 
 media_folder: "uploads"
 public_folder: "/uploads"
