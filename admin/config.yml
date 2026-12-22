@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: ddovhpolyk9-glitch/ddovhopolyk9-glitch.github.io
+  repo: ddovhopolyk9-glitch/ddovhopolyk9-glitch.github.io
   branch: main
   base_url: https://walknoir-oauth.ddovhopolyk9.workers.dev
   auth_endpoint: auth
