@@ -1,3 +1,14 @@
 {
-  "items": []
+  "items": [
+    {
+      "type": "image",
+      "media": "/uploads/48d8f118160aec31e9b429931d42799d.jpg",
+      "caption": "Тестуємо банкр"
+    },
+    {
+      "type": "image",
+      "media": "/uploads/9b8f4c03a35d166a128d3db7fc8c594f.jpg",
+      "caption": "Qantum - твій перший крок у власний стиль"
+    }
+  ]
 }
