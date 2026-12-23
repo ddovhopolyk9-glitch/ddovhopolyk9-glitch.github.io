@@ -6,7 +6,8 @@ window.WALK_CONFIG = {
     bannerDescWords: 15, // Ліміт слів під банером
     weeklyFeatured: 5, // Ліміт каруселі «Головні тексти тижня»
     relatedArticles: 5, // Ліміт «ТАКОЖ на WALK»
-    articleChunkWords: 70, // Розбиття тіла статті по 70 слів
+    articleChunkWords: 70, // Розбиття тіла статті по 70 слів (мобільна версія)
+    articleChunkWordsDesktop: 110, // Розбиття тіла статті по 110 слів (десктопна версія)
     maxTags: 6, // Ліміт тегів на статтю
     sourceShortLimit: 15, // Якщо > 15 символів -> обрізається до 10 + "..."
     sourceTruncateTo: 10
@@ -111,7 +112,7 @@ window.WALK_CONFIG = {
   legalContent: {
     uk: {
       terms: `Останнє оновлення: 19 грудня 2026 року\n\nЦі Умови використання регулюють доступ до вебсайту видання Walknoir (далі – «Сайт», «Видання») та порядок його використання. Переглядаючи матеріали Сайту або надсилаючи звернення через доступні канали зв’язку, ви погоджуєтеся з цими Умовами.\n\n1. Призначення Сайту\nWalknoir.
-Користуючись вебсайтом Walknoir, ви погоджуєтеся з цими Умовами використання. 
+Користуючись вебсайтом Walknoir, ви погоджуєтеся з цими Умовами використання.
 Якщо ви не погоджуєтеся з ними, будь ласка, утримайтеся від використання сайту.
 
 1. Інтелектуальна власність
@@ -138,7 +139,7 @@ Walknoir поважає вашу приватність. Ця Політика �
 1. Які дані ми збираємо
 Ми не вимагаємо реєстрації для перегляду матеріалів. Ми можемо отримувати лише:
 
-Дані, які ви надсилаєте добровільно: 
+Дані, які ви надсилаєте добровільно:
 вашу електронну адресу, ім’я та зміст повідомлення, коли ви пишете нам на пошту.
 
 Технічну інформацію: базові знеособлені дані браузера чи пристрою (тип пристрою, мова інтерфейсу, приблизний регіон), необхідні для коректного відображення сайту та роботи налаштувань (наприклад, вибору мови).
@@ -153,8 +154,8 @@ Walknoir поважає вашу приватність. Ця Політика �
 
 4. Контакти
 З питань щодо цієї Політики або видалення ваших звернень пишіть на main.walknoir@gmail.com
-— (загальні питання) 
-або 
+— (загальні питання)
+або
 
 ads.walknoir@gmail.com (партнерство та реклама).`
     },
@@ -196,8 +197,8 @@ This website may use browser local storage (localStorage) or essential technical
 Our articles and footer include links to third-party platforms (YouTube, Instagram, TikTok, X, Telegram). We are not responsible for the privacy practices of those services and encourage you to review their respective policies.
 
 4. Contact Us
-If you have questions about this Policy or wish to request deletion of your correspondence, contact us at main.walknoir@gmail.com (general inquiries) 
-or 
+If you have questions about this Policy or wish to request deletion of your correspondence, contact us at main.walknoir@gmail.com (general inquiries)
+or
 ads.walknoir@gmail.com (partnerships and advertising).`
     }
   }
