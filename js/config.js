@@ -1,117 +1,116 @@
 window.WALK_CONFIG = {
-  // 1. Ліміти (змінюються з коду)
-  limits: {
-    bannerMedia: 3, // Макс. кількість файлів у головному банері та Walkflow
-    bannerFadeInterval: 10000, // 10 секунд
-    bannerDescWords: 15, // Ліміт слів під банером
-    weeklyFeatured: 5, // Ліміт каруселі «Головні тексти тижня»
-    relatedArticles: 5, // Ліміт «ТАКОЖ на WALK»
-    articleChunkWords: 70, // Розбиття тіла статті по 70 слів (мобільна версія)
-    articleChunkWordsDesktop: 110, // Розбиття тіла статті по 110 слів (десктопна версія)
-    maxTags: 6, // Ліміт тегів на статтю
-    sourceShortLimit: 15, // Якщо > 15 символів -> обрізається до 10 + "..."
-    sourceTruncateTo: 10
-  },
+ // 1. Ліміти (змінюються з коду)
+ limits: {
+   bannerMedia: 3, // Макс. кількість файлів у головному банері та Walkflow
+   bannerFadeInterval: 10000, // 10 секунд
+   bannerDescWords: 15, // Ліміт слів під банером
+   weeklyFeatured: 5, // Ліміт каруселі «Головні тексти тижня»
+   relatedArticles: 5, // Ліміт «ТАКОЖ на WALK»
+   articleChunkWords: 70, // Розбиття тіла статті по 70 слів
+   maxTags: 6, // Ліміт тегів на статтю
+   sourceShortLimit: 15, // Якщо > 15 символів -> обрізається до 10 + "..."
+   sourceTruncateTo: 10
+ },
 
-  // 2. Головні розділи (синхронізуються між головною, меню та селектором у статтях)
-  sections: [
-    { id: 'institutions', uk: 'Інституції', en: 'Institutions' },
-    { id: 'technologies', uk: 'Технології', en: 'Technologies' },
-    { id: 'fashion-design', uk: 'Мода та Дизайн', en: 'Fashion & Design' },
-    { id: 'beauty', uk: 'Краса', en: 'Beauty' }
-  ],
+ // 2. Головні розділи (синхронізуються між головною, меню та селектором у статтях)
+ sections: [
+   { id: 'institutions', uk: 'Інституції', en: 'Institutions' },
+   { id: 'technologies', uk: 'Технології', en: 'Technologies' },
+   { id: 'fashion-design', uk: 'Мода та Дизайн', en: 'Fashion & Design' },
+   { id: 'beauty', uk: 'Краса', en: 'Beauty' }
+ ],
 
-  // 3. Посилання на Telegram (Walkflow) та соцмережі
-  links: {
-    walkflowTelegram: 'https://t.me/+MSw_fClsdudmNzgy/+ВАШ_ЗАКРИТИЙ_КАНАЛ',
-    socials: [
-      { name: 'YouTube', url: 'https://www.youtube.com/@walknoir', icon: 'youtube' },
-      { name: 'X', url: 'https://x.com/Walknoir', icon: 'x' },
-      { name: 'Instagram', url: 'https://www.instagram.com/walknoir?jplx=MTZjOGoycG5sYjZrNw==', icon: 'instagram' },
-      { name: 'TikTok', url: 'https://tiktok.com/@walk.magazine', icon: 'tiktok' }
-    ]
-  },
+ // 3. Посилання на Telegram (Walkflow) та соцмережі
+ links: {
+   walkflowTelegram: 'https://t.me/+MSw_fClsdudmNzgy/+ВАШ_ЗАКРИТИЙ_КАНАЛ',
+   socials: [
+     { name: 'YouTube', url: 'https://www.youtube.com/@walknoir', icon: 'youtube' },
+     { name: 'X', url: 'https://x.com/Walknoir', icon: 'x' },
+     { name: 'Instagram', url: 'https://www.instagram.com/walknoir?jplx=MTZjOGoycG5sYjZrNw==', icon: 'instagram' },
+     { name: 'TikTok', url: 'https://tiktok.com/@walk.magazine', icon: 'tiktok' }
+   ]
+ },
 
-  // 4. Контакти (редагується з коду)
-  contacts: {
-    phone: '+380 99 694 38 85',
-    mainEmail: 'main.walknoir@gmail.com',
-    adsEmail: 'ads.walknoir@gmail.com',
-    proposalSubject: 'Пропозиція для покращення матеріалу'
-  },
+ // 4. Контакти (редагується з коду)
+ contacts: {
+   phone: '+380 99 694 38 85',
+   mainEmail: 'main.walknoir@gmail.com',
+   adsEmail: 'ads.walknoir@gmail.com',
+   proposalSubject: 'Пропозиція для покращення матеріалу'
+ },
 
-  // 5. Тексти інтерфейсу (УК / EN)
-  i18n: {
-    uk: {
-      tagline: 'про структуру та дизайн майбутнього',
-      menuBtn: 'МЕНЮ',
-      searchPlaceholder: 'Пошук...',
-      weeklyTitle: 'Головні тексти тижня',
-      walkflowText: 'Простір закритих матеріалів, кураторських добірок та камерних подій Walknoir. Доступ лише за членством.',
-      walkflowBtn: 'Отримати членство',
-      relatedTitle: 'ТАКОЖ на WALK',
-      contactsPageTitle: 'Контакти та Редакція',
-      officeTitle: 'Офіс редакції',
-      proposalTitle: 'Пропозиції щодо покращення матеріалів',
-      proposalPlaceholder: 'Введіть текст вашої пропозиції...',
-      sendBtn: 'Надіслати',
-      helpBtn: 'ДОВІДКА',
-      helpModalText: 'За бажанням вкажіть у листі власне ім’я та прізвище. Якщо ваша ідея втілиться у виданні, ми із вдячністю відзначимо ваш внесок :)',
-      adsTitle: 'Реклама',
-      adsDesc: 'Пропозиції щодо інтеграції й реклами приймаються на ads.walknoir@gmail.com',
-      teamTitle: 'Команда',
-      teamFooterNote: 'Будемо раді бачити нові обличчя у нас в команді...',
-      navContacts: 'Контакти',
-      navAds: 'Реклама',
-      navTeam: 'Команда',
-      navProposals: 'Пропозиції',
-      navSafety: 'Безпека',
-      navPrivacy: 'Політика конфіденційності',
-      navTerms: 'Умови використання',
-      legalPageTitle: 'Безпека й Умови',
-      footerCopy: '© 2026 Walknoir\nУсі права захищено. Повне або часткове відтворення матеріалів можливе лише з письмового дозволу редакції та за наявності активного гіперпосилання.\nКонтент видання призначений для осіб старше 18 років (18+)',
-      sourceLabel: 'Джерело',
-      emptySection: 'Поки що в цьому розділі немає матеріалів.',
-      noSearchResults: 'За вашим запитом нічого не знайдено.'
-    },
-    en: {
-      tagline: 'on the structure and design of the future',
-      menuBtn: 'MENU',
-      searchPlaceholder: 'Search...',
-      weeklyTitle: 'Featured Stories of the Week',
-      walkflowText: 'A space for private essays, curated selections, and intimate Walknoir events. Members only.',
-      walkflowBtn: 'Get Membership',
-      relatedTitle: 'ALSO on WALK',
-      contactsPageTitle: 'Contacts & Editorial',
-      officeTitle: 'Editorial Office',
-      proposalTitle: 'Suggestions to improve our materials',
-      proposalPlaceholder: 'Write your suggestion here...',
-      sendBtn: 'Send',
-      helpBtn: 'NOTE',
-      helpModalText: 'Optionally include your full name in the email. If your idea shapes a future piece, we would love to credit your contribution :)',
-      adsTitle: 'Advertising',
-      adsDesc: 'For integrations and advertising inquiries, please contact ads.walknoir@gmail.com',
-      teamTitle: 'Team',
-      teamFooterNote: 'We are always happy to welcome new faces to our team...',
-      navContacts: 'Contacts',
-      navAds: 'Advertising',
-      navTeam: 'Team',
-      navProposals: 'Suggestions',
-      navSafety: 'Safety',
-      navPrivacy: 'Privacy Policy',
-      navTerms: 'Terms of Use',
-      legalPageTitle: 'Safety & Terms',
-      footerCopy: '© 2026 Walknoir\nAll rights reserved. Full or partial reproduction is permitted only with written editorial consent and an active hyperlink.\nContent is intended for audiences aged 18+.',
-      sourceLabel: 'Source',
-      emptySection: 'No articles in this section yet.',
-      noSearchResults: 'No matching results found.'
-    }
-  },
+ // 5. Тексти інтерфейсу (УК / EN)
+ i18n: {
+   uk: {
+     tagline: 'про структуру та дизайн майбутнього',
+     menuBtn: 'МЕНЮ',
+     searchPlaceholder: 'Пошук...',
+     weeklyTitle: 'Головні тексти тижня',
+     walkflowText: 'Простір закритих матеріалів, кураторських добірок та камерних подій Walknoir. Доступ лише за членством.',
+     walkflowBtn: 'Отримати членство',
+     relatedTitle: 'ТАКОЖ на WALK',
+     contactsPageTitle: 'Контакти та Редакція',
+     officeTitle: 'Офіс редакції',
+     proposalTitle: 'Пропозиції щодо покращення матеріалів',
+     proposalPlaceholder: 'Введіть текст вашої пропозиції...',
+     sendBtn: 'Надіслати',
+     helpBtn: 'ДОВІДКА',
+     helpModalText: 'За бажанням вкажіть у листі власне ім’я та прізвище. Якщо ваша ідея втілиться у виданні, ми із вдячністю відзначимо ваш внесок :)',
+     adsTitle: 'Реклама',
+     adsDesc: 'Пропозиції щодо інтеграції й реклами приймаються на ads.walknoir@gmail.com',
+     teamTitle: 'Команда',
+     teamFooterNote: 'Будемо раді бачити нові обличчя у нас в команді...',
+     navContacts: 'Контакти',
+     navAds: 'Реклама',
+     navTeam: 'Команда',
+     navProposals: 'Пропозиції',
+     navSafety: 'Безпека',
+     navPrivacy: 'Політика конфіденційності',
+     navTerms: 'Умови використання',
+     legalPageTitle: 'Безпека й Умови',
+     footerCopy: '© 2026 Walknoir\nУсі права захищено. Повне або часткове відтворення матеріалів можливе лише з письмового дозволу редакції та за наявності активного гіперпосилання.\nКонтент видання призначений для осіб старше 18 років (18+)',
+     sourceLabel: 'Джерело',
+     emptySection: 'Поки що в цьому розділі немає матеріалів.',
+     noSearchResults: 'За вашим запитом нічого не знайдено.'
+   },
+   en: {
+     tagline: 'on the structure and design of the future',
+     menuBtn: 'MENU',
+     searchPlaceholder: 'Search...',
+     weeklyTitle: 'Featured Stories of the Week',
+     walkflowText: 'A space for private essays, curated selections, and intimate Walknoir events. Members only.',
+     walkflowBtn: 'Get Membership',
+     relatedTitle: 'ALSO on WALK',
+     contactsPageTitle: 'Contacts & Editorial',
+     officeTitle: 'Editorial Office',
+     proposalTitle: 'Suggestions to improve our materials',
+     proposalPlaceholder: 'Write your suggestion here...',
+     sendBtn: 'Send',
+     helpBtn: 'NOTE',
+     helpModalText: 'Optionally include your full name in the email. If your idea shapes a future piece, we would love to credit your contribution :)',
+     adsTitle: 'Advertising',
+     adsDesc: 'For integrations and advertising inquiries, please contact ads.walknoir@gmail.com',
+     teamTitle: 'Team',
+     teamFooterNote: 'We are always happy to welcome new faces to our team...',
+     navContacts: 'Contacts',
+     navAds: 'Advertising',
+     navTeam: 'Team',
+     navProposals: 'Suggestions',
+     navSafety: 'Safety',
+     navPrivacy: 'Privacy Policy',
+     navTerms: 'Terms of Use',
+     legalPageTitle: 'Safety & Terms',
+     footerCopy: '© 2026 Walknoir\nAll rights reserved. Full or partial reproduction is permitted only with written editorial consent and an active hyperlink.\nContent is intended for audiences aged 18+.',
+     sourceLabel: 'Source',
+     emptySection: 'No articles in this section yet.',
+     noSearchResults: 'No matching results found.'
+   }
+ },
 
-  // 6. Юридичні тексти (редагується з коду)
-  legalContent: {
-    uk: {
-      terms: `Останнє оновлення: 19 грудня 2026 року\n\nЦі Умови використання регулюють доступ до вебсайту видання Walknoir (далі – «Сайт», «Видання») та порядок його використання. Переглядаючи матеріали Сайту або надсилаючи звернення через доступні канали зв’язку, ви погоджуєтеся з цими Умовами.\n\n1. Призначення Сайту\nWalknoir.
+ // 6. Юридичні тексти (редагується з коду)
+ legalContent: {
+   uk: {
+     terms: `Останнє оновлення: 19 грудня 2026 року\n\nЦі Умови використання регулюють доступ до вебсайту видання Walknoir (далі – «Сайт», «Видання») та порядок його використання. Переглядаючи матеріали Сайту або надсилаючи звернення через доступні канали зв’язку, ви погоджуєтеся з цими Умовами.\n\n1. Призначення Сайту\nWalknoir.
 Користуючись вебсайтом Walknoir, ви погоджуєтеся з цими Умовами використання.
 Якщо ви не погоджуєтеся з ними, будь ласка, утримайтеся від використання сайту.
 
@@ -127,7 +126,7 @@ window.WALK_CONFIG = {
 
 4. Зміни в Умовах та контакти
 Ми можемо оновлювати ці Умови без попереднього індивідуального повідомлення; актуальна версія завжди доступна на цій сторінці. З усіх питань пишіть на main.walknoir@gmail.com.`,
-      privacy: `Ми не збираємо персональні дані автоматично й не використовуємо приховані розсилки. Звернення, надіслані через поштовий конструктор, передаються напряму через ваш поштовий клієнт. Ім'я та прізвище, вказані за вашим бажанням, використовуються лише для зворотного зв'язку або згадки вашого внеску за вашою згодою.
+     privacy: `Ми не збираємо персональні дані автоматично й не використовуємо приховані розсилки. Звернення, надіслані через поштовий конструктор, передаються напряму через ваш поштовий клієнт. Ім'я та прізвище, вказані за вашим бажанням, використовуються лише для зворотного зв'язку або згадки вашого внеску за вашою згодою.
 
 
 Політика конфіденційності Walknoir
@@ -158,9 +157,9 @@ Walknoir поважає вашу приватність. Ця Політика �
 або
 
 ads.walknoir@gmail.com (партнерство та реклама).`
-    },
-    en: {
-      terms: `Last updated: December 19, 2026\n\nThese Terms of Use govern access to the Walknoir website. By browsing the Site or reaching out through available channels, you agree to these Terms.\n\n1. Purpose\nWalknoir Walknoir Terms of Use
+   },
+   en: {
+     terms: `Last updated: December 19, 2026\n\nThese Terms of Use govern access to the Walknoir website. By browsing the Site or reaching out through available channels, you agree to these Terms.\n\n1. Purpose\nWalknoir Walknoir Terms of Use
 
 
 By accessing or using the Walknoir website, you agree to these Terms of Use. If you do not agree with them, please discontinue using the website.
@@ -200,6 +199,6 @@ Our articles and footer include links to third-party platforms (YouTube, Instagr
 If you have questions about this Policy or wish to request deletion of your correspondence, contact us at main.walknoir@gmail.com (general inquiries)
 or
 ads.walknoir@gmail.com (partnerships and advertising).`
-    }
-  }
+   }
+ }
 };
