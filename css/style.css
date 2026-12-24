@@ -856,7 +856,7 @@ body.menu-open .menu-sections-list a:nth-child(4) { transition-delay: 0.26s; }
    gap: 12px 20px;
  }
 }
-/* ====== ДЕСКТОП: ЖУРНАЛЬНИЙ БАЛАНС СТАТТІ ====== */
+/* ====== ДЕСКТОП: АДАПТАЦІЯ ТЕКСТУ ТА ФОРМАТУ ФОТО ====== */
 @media (min-width: 1024px) {
   .article-body-chunk {
     font-size: 18px;
@@ -866,23 +866,27 @@ body.menu-open .menu-sections-list a:nth-child(4) { transition-delay: 0.26s; }
     margin: 24px auto;
   }
 
+  /* -5% від попереднього розміру рамки (поставиш 85% = -15%, 100% = як було) */
   .article-media-box,
   #article-preview {
-    max-width: 680px;
+    width: 90%;
+    max-width: 640px;
     margin: 20px auto;
+    background: transparent;
   }
 
   .article-media-box img,
   .article-media-box video,
   #article-preview img {
     width: 100%;
-    max-height: 460px;
-    object-fit: cover;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
     border-radius: var(--radius-card);
   }
 
   .article-card-media {
-    width: 88%;
+    width: 95%;
     margin: 0 auto;
   }
 }
