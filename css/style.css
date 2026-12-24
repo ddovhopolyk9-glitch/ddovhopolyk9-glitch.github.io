@@ -856,3 +856,33 @@ body.menu-open .menu-sections-list a:nth-child(4) { transition-delay: 0.26s; }
    gap: 12px 20px;
  }
 }
+/* ====== ДЕСКТОП: ЖУРНАЛЬНИЙ БАЛАНС СТАТТІ ====== */
+@media (min-width: 1024px) {
+  .article-body-chunk {
+    font-size: 18px;
+    line-height: 1.65;
+    font-weight: 600;
+    max-width: 680px;
+    margin: 24px auto;
+  }
+
+  .article-media-box,
+  #article-preview {
+    max-width: 620px;
+    margin: 20px auto;
+  }
+
+  .article-media-box img,
+  .article-media-box video,
+  #article-preview img {
+    width: 100%;
+    max-height: 460px;
+    object-fit: cover;
+    border-radius: var(--radius-card);
+  }
+
+  .article-card-media {
+    width: 88%;
+    margin: 0 auto;
+  }
+}
