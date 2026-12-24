@@ -868,7 +868,7 @@ body.menu-open .menu-sections-list a:nth-child(4) { transition-delay: 0.26s; }
 
   .article-media-box,
   #article-preview {
-    max-width: 620px;
+    max-width: 680px;
     margin: 20px auto;
   }
 
