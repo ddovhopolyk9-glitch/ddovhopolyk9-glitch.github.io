@@ -4,6 +4,11 @@
       "type": "video",
       "media": "/uploads/lv_0_20261225161231.mp4",
       "caption": "Walkflow це клуб наших читачів, де ви можете бути першими"
+    },
+    {
+      "type": "image",
+      "media": "/uploads/team.walk.png",
+      "caption": "Team Walknoir у пошуках авторів, дизайнерів, програмістів..."
     }
   ]
 }
