@@ -54,6 +54,11 @@
           "priority": 5,
           "type": "image",
           "media": "/uploads/pexels-jonathanborba-14561695.jpg"
+        },
+        {
+          "priority": 6,
+          "type": "image",
+          "media": "/uploads/pexels-matteo-milan-136935423-19401968.jpg"
         }
       ],
       "title": "Чому ми все частіше обираємо штучні ялинки — і справа тут не лише в економії",
